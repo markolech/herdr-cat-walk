@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Cat watch",
+  "overlay": { "kind": "window", "frame": "none", "key": "cat-watch", "keep": true, "at": { "x": 0, "y": 0 } },
+  "palette": [
+    { "title": "Cat watch: on / off", "command": "mod.open", "args": { "name": "cat-watch" }, "words": "cat kitty auto waiting" }
+  ]
+}
